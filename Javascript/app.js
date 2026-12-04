@@ -59,3 +59,24 @@ else {
     console.log("Odd Number");
 }
 
+//Practice Qs: Create  a System to  calculate popcorn price based on the  size customer asked for:
+    // If size is 'XL', price is 250
+    // If size is 'L', price is 200
+    //If size is 'M', price is 150
+    //If size is 'S', price is 100
+
+let size = "L";
+if(size == "XL") {
+    console.log("Price is 250");
+}
+else if(size == "L") {
+    console.log("Price is 200");
+}
+else if(size == "M") {
+    console.log("Price is 150");
+}
+else {
+    console.log("Price is 100");
+}
+
+
