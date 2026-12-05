@@ -79,4 +79,42 @@ else {
     console.log("Price is 100");
 }
 
+//Nested If Else Statement
+let marks = 5;
+if(marks >= 90) {
+    console.log("Grade A");
+    if(marks >= 95) {
+        console.log("You are topper");
+    }
+}
+else if(marks >= 80) {
+    console.log("Grade B");
+}
+else {
+    console.log("Grade C");
+}
 
+
+//Logic Operators: Logical Operators to combine expressions
+// AND (&&), OR (||), NOT (!)
+let age1 = 20;
+let age2 = 25;
+let age3 = 30;
+if (age1 >= 18 && age2 >= 18 && age3 >= 18) {
+    console.log("All are eligible to vote");
+}
+else {
+    console.log("All are not eligible to vote");
+}
+
+//Practice Qs: Check if a number is positive, negative or zero`
+let num = 0;
+if(num > 0 || num == 0) {
+    console.log("Positive Number");
+}
+else if(num < 0) {
+    console.log("Negative Number");
+}
+else {
+    console.log("Zero");
+}
