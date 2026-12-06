@@ -118,3 +118,57 @@ else if(num < 0) {
 else {
     console.log("Zero");
 }
+
+let num1 = 10;
+let num2 = 20;
+if(num1 >= 10 && num2 <= 20) {
+    console.log("Both numbers are within the specified range");
+}
+if(num1 < 10 || num2 > 20) {
+    console.log("At least one number is outside the specified range");
+}
+
+if(!(num1 == 10)) {
+    console.log("num1 is not equal to 10");
+}        
+  
+//Practice Qs: A " Good string"  is a string that starts with the letter 'a' & 
+// has a length > 3. Write a Program to find if a string is good or not. 
+ let str = "apple";
+if(str[0] == 'a' && str.length > 3) {
+    console.log("Good String");
+}
+else {
+    console.log("Not a Good String");
+}
+
+if(str[0] == 'a' || str.length > 3) {
+    console.log("Good String");
+}
+
+//Practice Qs: A " Good string"  is a string that starts with the letter 'a' &
+// has a length > 3. Write a Program to find if a string is good or not.
+let str1 = "apple";
+if(str1[0] == 'a' && str1.length > 3) {
+    console.log("Good String");
+}
+else {
+    console.log("Not a Good String");
+}   
+
+//Practice Qs: A " Good string"  is a string that starts with the letter 'a' &
+// has a length > 3. Write a Program to find if a string is good or not.
+let str2 = "apple";
+if(str2[0] == 'a' && str2.length > 3) {
+    console.log("Good String");
+}
+else {
+    console.log("Not a Good String");
+}       
+  
+
+
+
+
+
+
