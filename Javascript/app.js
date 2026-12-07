@@ -159,12 +159,25 @@ else {
 //Practice Qs: A " Good string"  is a string that starts with the letter 'a' &
 // has a length > 3. Write a Program to find if a string is good or not.
 let str2 = "apple";
-if(str2[0] == 'a' && str2.length > 3) {
+if(str2[0] === 'a' && str2.length > 3) {
     console.log("Good String");
 }
 else {
     console.log("Not a Good String");
-}       
+}   
+
+
+//Pridict the output of the following code snippet:
+let predictedNum = 12;
+
+if(predictedNum % 3 ===0 && ( ( predictedNum + 1 == 15) || (predictedNum - 1 == 11))) {
+    console.log("Condition is true");
+}
+else {
+    console.log("Condition is false");
+} // output: Condition is true
+
+
   
 
 
