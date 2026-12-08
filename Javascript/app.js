@@ -57,7 +57,8 @@ if(number % 2 == 0) {
 }
 else {
     console.log("Odd Number");
-}
+}git status 
+
 
 //Practice Qs: Create  a System to  calculate popcorn price based on the  size customer asked for:
     // If size is 'XL', price is 250
@@ -176,6 +177,45 @@ if(predictedNum % 3 ===0 && ( ( predictedNum + 1 == 15) || (predictedNum - 1 == 
 else {
     console.log("Condition is false");
 } // output: Condition is true
+
+
+
+// Truthy and Falsy Values in JavaScript
+// Falsy Values: false, 0,-0, 0n(BigInt value), ""(empty string), null, undefined, NaN
+// Truthy Values: true, 1, "string", [], {}, function() {}, etc.
+
+if("") {
+    console.log("This is a truthy value");
+} else{
+    console.log("This is a falsy value");
+}
+
+if(0) {
+    console.log("This is a truthy value");
+} else{
+    console.log("This is a falsy value");
+}
+
+
+if(" ") {
+    console.log("This is a truthy value");
+} else{
+    console.log("This is a falsy value");
+}
+if("Ayush") {
+    console.log("This is a truthy value");
+} else{
+    console.log("This is a falsy value");
+}
+
+
+
+if(1) {
+    console.log("This is a truthy value");
+} else{
+    console.log("This is a falsy value");
+}
+
 
 
   
