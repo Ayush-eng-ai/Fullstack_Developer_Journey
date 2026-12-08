@@ -216,6 +216,17 @@ if(1) {
     console.log("This is a falsy value");
 }
 
+if(0) {
+    console.log("This is a truthy value");
+} else{
+    console.log("This is a falsy value");
+}
+if(0) {
+    console.log("This is a truthy value");
+} else{
+    console.log("This is a falsy value");
+}
+
 
 
   
