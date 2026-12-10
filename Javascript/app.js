@@ -238,7 +238,7 @@ if(number1) {
 
 // Used when  we  have  some fixed  values that we need to compare to.
 
-let color = "red";
+let color = "yellow";
 
 switch(color) {
     case "red":
@@ -253,6 +253,55 @@ switch(color) {
     default:
         console.log("Invalid Color");
 }   
+
+// Practice Qs: use switch statement to print the day of the week using a number variable  'day' with values 1 to 7. 1 = monday, 2 = Tuesday, 3 = Wednesday, 4 = Thursday, 5 = Friday, 6 = Saturday, 7 = Sunday. If the value of 'day' is not between 1 and 7, print "Invalid Day".
+
+let day = 8;
+
+switch(day) {
+    case 1:
+        console.log("Monday");
+        break;
+    case 2:
+        console.log("Tuesday");
+        break;
+    case 3:
+        console.log("Wednesday");
+        break;
+    case 4:
+        console.log("Thursday");
+        break;
+    case 5:
+        console.log("Friday");
+        break;
+    case 6:
+        console.log("Saturday");
+        break;
+    case 7:
+        console.log("Sunday");
+        break;
+    default:
+        console.log("Invalid Day");
+}   
+
+
+// Alert & Prompt: Alert is used to display a message to the user in a dialog box. Prompt is used to get input from the user in a dialog box.
+// let userName = prompt("Enter your name:");
+// alert(`Hello ${userName}`);
+
+alert("Hello Ayush");
+console.log("Hello Ayush");
+console.error(" this is an error message");
+
+console.warn(" this is a warning message");
+let FirstName = prompt("Enter your name:");
+let LastName = prompt("Enter your last name:");
+console.log(`Hello ${FirstName} ${LastName}`);
+
+
+
+
+
 
 
   
