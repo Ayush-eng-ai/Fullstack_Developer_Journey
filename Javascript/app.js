@@ -57,7 +57,7 @@ if(number % 2 == 0) {
 }
 else {
     console.log("Odd Number");
-}git status 
+}
 
 
 //Practice Qs: Create  a System to  calculate popcorn price based on the  size customer asked for:
@@ -216,17 +216,43 @@ if(1) {
     console.log("This is a falsy value");
 }
 
-if(0) {
-    console.log("This is a truthy value");
-} else{
-    console.log("This is a falsy value");
-}
-if(0) {
+
+
+
+let string = "";
+
+if(string) {
     console.log("This is a truthy value");
 } else{
     console.log("This is a falsy value");
 }
 
+let number1 = 0;
+if(number1) {
+    console.log("This is a truthy value");
+} else{
+    console.log("This is a falsy value");
+}   
+
+//Switch Statement: A switch statement is used to perform different actions based on different conditions.
+
+// Used when  we  have  some fixed  values that we need to compare to.
+
+let color = "red";
+
+switch(color) {
+    case "red":
+        console.log("Stop");
+        break;
+    case "yellow":
+        console.log("Get Ready");
+        break;
+    case "green":
+        console.log("Go");
+        break;
+    default:
+        console.log("Invalid Color");
+}   
 
 
   
