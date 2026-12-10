@@ -299,6 +299,56 @@ let LastName = prompt("Enter your last name:");
 console.log(`Hello ${FirstName} ${LastName}`);
 
 
+// String Methods: let msg = " Hello World";
+
+// str.trim() - removes whitespace from both ends of a string
+let msg = " Hello World ";
+// let msg = " Hello World ";
+console.log(msg.trim()); // Output: "Hello World"
+
+// String are Immutable in JS
+
+// No  changes can be made to the original strings.
+// Whenever we do try to make a change, a new string is created and old one remains same.
+
+
+// String Methods: let str = "Random string";
+let Sstr = "Random string";
+console.log(Sstr.toUpperCase()); // Output: "RANDOM STRING"
+console.log(Sstr.toLowerCase()); // Output: "random string"
+
+// String Methods with Arguments: let str = "Hello World";
+// indexof() - returns the index of the first occurrence of a specified value in a string. If the value is not found, it returns -1.
+
+let Sstr1 = "I love World";
+console.log(Sstr1.indexOf("World"));
+console.log(Sstr1.indexOf("world")); // Output: -1 (case-sensitive)
+console.log(Sstr1.indexOf("o")); // Output: 4 (first occurrence of "o")
+
+
+
+// Method Chaining: We can chain multiple string methods together to perform complex operations on strings.
+//Using one method after another. Order of execution is from left to right. The output of one method becomes the input for the next method. (str.toUpperCase().trim())
+
+let str3 = "   i love ayush     "
+console.log(str3.toUpperCase().trim())
+
+//slice: Return a part of the  original string as a new string.
+
+let str4= "iloveAyush"
+
+console.log(str4.slice(4))
+
+
+
+
+
+
+
+
+
+
+
 
 
 
