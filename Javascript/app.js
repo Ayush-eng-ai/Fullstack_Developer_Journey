@@ -341,7 +341,16 @@ console.log(str4.slice(4))
 
 
 
-amcnftc zxchgfdzvcsa ayudavghcx  yx gyx cdsacnc zb 
+// Replace: Searches a value in the  string & returns a new string with the value replaced.
+
+let str5 = "IlOVECODING";
+
+str.slice("love","do") 
+
+
+
+
+
 
 
 
