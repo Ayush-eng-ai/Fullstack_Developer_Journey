@@ -345,7 +345,13 @@ console.log(str4.slice(4))
 
 let str5 = "IlOVECODING";
 
-str.slice("love","do") 
+rep = str5.replace("love","do") 
+print(rep)
+
+
+rep2 = str5.replace("I","My")
+
+print(rep2)
 
 
 
