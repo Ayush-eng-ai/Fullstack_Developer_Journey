@@ -351,7 +351,17 @@ print(rep)
 
 rep2 = str5.replace("I","My")
 
-print(rep2)
+console.log(rep2)
+let str6 = "ILove my india"
+console.log(str6.slice("india", "Ayush"))
+
+
+
+
+
+
+
+
 
 
 
