@@ -357,6 +357,36 @@ console.log(str6.slice("india", "Ayush"))
 
 
 
+//Arrays : Type of  Data Structure 
+
+//Practice QS : For the given  start  of an array, change it to final from using  methods.
+
+        // start : ['January', 'july', 'March', 'august']
+
+        // Final : ['July', 'June', 'march', 'august']
+
+let months = ['january', 'July', 'March', 'august']
+
+months.sift();
+months.sift();
+months.unshift("june");
+months.unshift("July")
+months.push("December");
+months.pop();
+
+//Array Methods: 
+// indexof : return index of something
+let primary = ["red", "yellow", "blue"]
+
+primary.indexOf("yellow");
+
+// include: search for a value
+primary.includes("red");
+
+
+
+
+
 
 
 
