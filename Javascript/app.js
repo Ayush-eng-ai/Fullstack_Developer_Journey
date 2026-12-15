@@ -383,6 +383,30 @@ primary.indexOf("yellow");
 // include: search for a value
 primary.includes("red");
 
+//Concat: merge 2 arrays 
+
+let pimary1  = ["red", "yellow", "blue"];
+let secondary = ["orange", "green", "voilet"];
+
+console.log(primary1.concat(secondary));
+
+
+// reverse: reverse an array
+console.log(primary1.reverse());
+
+//slice: copies a portion of an array
+
+let colors = ["red", "yellow", "blue", "orange", "pink", "white"];
+
+colors.slice();
+colors.slice(2);
+colors.slice(2, 3);
+
+colors.slice(-2);
+
+
+
+
 
 
 
