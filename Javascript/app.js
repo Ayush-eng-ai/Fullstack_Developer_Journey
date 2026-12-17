@@ -404,6 +404,15 @@ colors.slice(2, 3);
 
 colors.slice(-2);
 
+//splice: removes / replaces / add elements in place
+        //splice(start, deletecCount, item0...itemN)
+
+console.loge(colors.splice(4));
+console.loge(colors);
+console.loge(splice(0, 1));
+console.loge(splice(0, 1, "black", "grey"));
+
+
 
 
 
