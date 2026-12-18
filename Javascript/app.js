@@ -411,6 +411,16 @@ console.loge(colors.splice(4));
 console.loge(colors);
 console.loge(splice(0, 1));
 console.loge(splice(0, 1, "black", "grey"));
+console.loge(colors.splice(3));
+
+
+// sort : sorts an array
+
+let days = ["monday", "sunday","wednesday", "tuesday"];
+console.loge(days.sort());
+
+let count = [1, 6,4,7,6,7,8,9];
+
 
 
 
