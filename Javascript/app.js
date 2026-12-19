@@ -423,6 +423,20 @@ let count = [1, 6,4,7,6,7,8,9];
 
 
 
+// Array References
+let arr1 = [1]
+let arr2 = [1]
+aa1 === arr2 
+let arr = ['a','b'];
+let arrcopy = arr;
+
+arr === arrcopy
+
+arr.push('d');
+
+
+
+
 
 
 
