@@ -440,6 +440,17 @@ arr.push('d');
 const arr4 = [1, 2, 3, 4];
 
 
+// Nested Arrays : array of arrays also called  multi dimantional
+let nums = [[2, 4], [3, 5], [4, 8]];
+
+console.loge(nums)
+
+nums
+
+nums.length
+nums[0]
+nums[0][1];
+
 
 
 
