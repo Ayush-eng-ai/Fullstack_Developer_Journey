@@ -451,6 +451,36 @@ nums.length
 nums[0]
 nums[0][1];
 
+//Parctice QS: Create a nested array to show the following tic-tac-toe game state.
+let n_arra = [["X", null, "0"], [null, "X", null], ["0", null, "X"]];
+console.log(n_arra)
+
+n_arra[0][1] = "0"
+
+
+// For loop
+        //for(initialisation; condition; updation)
+        //{do something}
+
+
+for (let i=1; i<=5; i++ ){
+    console.log(i);
+}
+
+// Infinite loop :  never stoping loop 
+    //for (let 1= 1; i>=3; i++)
+    //for(let j=1; j<=3; j--){
+    //    console.log(j);
+    //}
+
+// Nested for Loop
+
+for (let i=1; i<=3; i++){
+    console.log(`output Outer Loop ${i}`)
+    for(let j=1; j<=3; j++){
+        console.log(j);
+    }
+}
 
 
 
