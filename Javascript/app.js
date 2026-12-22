@@ -494,6 +494,41 @@ while(i<=5) {
     i++;
 }
 
+// Favorite Movie
+
+let fav_movie = "Avtar";
+
+let guess = prompt("Enter a Favrate Movie: ");
+
+while((guess != fav_movie) && (guess != 'quit')){
+    
+    guess = prompt("Wrong try again : Enter a Favrate Movie: ");
+}
+
+if(guess == fav_movie) {
+    console.log("congrats!!");
+}else{
+    console.log("you quit")
+}
+
+
+// Break Keyword  How it work 
+let n = 1;
+while(n<=5){
+    if(n == 3){
+        break;
+    }
+    console.log(n);
+    i++;
+
+}
+
+console.log("We used break at 3");
+
+
+// 
+
+
 
 
 
