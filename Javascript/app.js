@@ -526,7 +526,28 @@ while(n<=5){
 console.log("We used break at 3");
 
 
-// 
+// Loop with Arrays
+
+let fruits = ["mango", "apple", "banana", "litchi", "orrange"];
+
+fruits.push("pineapple");
+
+
+for(let i = 0; i <fruits.length; i++) {
+    console.log(i, fruits[i0]);   
+}
+
+        // Nested loops with Nested Arrays 
+
+let heroes = [["ironeman", "spiderman", "thor"], ["superman", "wonder woman", "flash"]];
+
+for (let i =0; i < heroes.length; i++){
+    console.log(`List # ${i}`);
+    for (let j = 0; j < heroes[i].length; j++){
+        console.log(heroes[i][j]);
+    
+    }
+}
 
 
 
