@@ -550,6 +550,77 @@ for (let i =0; i < heroes.length; i++){
 }
 
 
+// for of loop
+
+        //for (element of collection){
+        //do something
+        //}
+
+for (fruit of fruits){
+    console.log(fruit);
+
+}
+
+for (char of "AyushRajput"){
+    console.log(char);
+}
+
+// Nested for of loop
+
+for(list of heroes){
+    for(hero of list){
+        console.log(hero);
+    }
+}
+
+
+
+//## Todo App 
+        // list - to show all todos
+        // add - to add a todo
+        //delete - to delete task
+        // quit  - to exit the todo 
+
+
+let todo = [];
+
+let req = prompt("please enter your request");
+
+while(true) {
+    if (req =='quit'){
+        console.log(("quitting app"));
+
+    }
+
+    if(req =  l){
+        console.log("------------");
+        for(let i=0; i<todo.length; i++) {
+            console.log(i, todo[i]);
+        }
+        
+        console.log("----------");
+
+    }else if(req =="add"){
+        let task = prompt("please enter the task you wont to add");
+        todo.push(task);
+        console.log("task added");
+
+    }else if (req =="delete"){
+        let idx = prompt("please enter the  task index");
+        todo.splice(idx, 1);
+        console.log("task deleted");
+
+    }else{
+        console.log("wrong request");
+    }
+
+    req = prompt("please enter your request");
+
+}
+
+console.log(req);
+
+
 
 
 
