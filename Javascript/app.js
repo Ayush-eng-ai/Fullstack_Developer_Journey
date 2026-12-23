@@ -717,6 +717,55 @@ console.log(student)
 
 
 
+//Object of Objects
+// Storing information of multiple students
+const classInfo = {
+    Ayush : {
+         grade: "A+",
+         city: "Delhi"
+    },
+    Piyush : {
+        grade: "B+",
+        city: "UP"
+    },
+    karan : {
+        grade: "AB+",
+        city: "Pune"
+    }
+}
+
+console.log(classInfo.Ayush.city);
+console.log(classInfo.Ayush.grade);
+
+
+// Array of objects
+
+const classInfo1= [
+     {  
+        name: "Aysuh",
+         grade: "A+",
+         city: "Delhi"
+    },
+     {
+        name: "Piyush",
+        grade: "B+",
+        city: "UP"
+    },
+    {
+        name: "Karna",
+        grade: "AB+",
+        city: "Pune"
+    }
+];
+console.log(classInfo1);
+console.log(classInfo1[1].name);
+console.log(classInfo1);
+console.log(classInfo1[1].city);
+console.log(classInfo1);
+console.log(classInfo1[1].grade = "B++");
+console.log(classInfo1);
+
+
 
 
 
