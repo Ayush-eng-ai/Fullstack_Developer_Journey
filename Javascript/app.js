@@ -765,6 +765,83 @@ console.log(classInfo1);
 console.log(classInfo1[1].grade = "B++");
 console.log(classInfo1);
 
+//Math Module : this  module build in module in Java Script.
+//Example :
+let num7= 0.55;
+
+let num8= 0.56;
+let num9=-0.75;
+console.log(Math.PI);
+console.log(Math.E);
+console.log(Math.random());
+console.log(Math.round(num8));
+
+let step1 = Math.random();
+console.log(step1);
+let step2 = 10 * step1;
+console.log(step2);
+let step3 = Math.floor(step2);
+console.log(step3);
+
+let ran = Math.floor( Math.random() * 10);
+console.log(ran);
+let ran1= Math.floor( Math.random() * 10);
+console.log(ran1);
+let ran2= Math.floor( Math.random() * 10);
+console.log(ran2);
+let ran3= Math.floor( Math.random() * 10);
+console.log(ran3);
+let ran4= Math.floor( Math.random() * 10);
+console.log(ran4);
+let ran5= Math.floor( Math.random() * 10);
+console.log(ran5);
+let ran6= Math.floor( Math.random() * 10);
+
+console.log(Math.floor( Math.random() * 10));
+
+console.log(Math.floor( Math.random() * 10));
+console.log(Math.floor( Math.random() * 10));
+console.log(Math.floor( Math.random() * 10));
+console.log(Math.floor( Math.random() * 10));
+
+console.log(Math.floor( Math.random() * 10) + 1);
+
+// Ques. Genrate a randome number between 1 and 100.
+console.log(Math.floor(Math.random() *100) +1);
+
+//Ques. Genrate a randome number between 1 and 5.
+console.log(Math.floor(Math.random() * 5) +1);
+
+
+//Guessing Game : User enters a max number & then tries to gues a randome genrated number between 1 to max.
+
+const max = prompt("Enter  the max number: ");
+console.log (max);
+
+const random = Math.floor(Math.random() * max) + 1;
+let guess = prompt("guess the number ");
+
+while(true){
+    if(guess == "quit") {
+        console.log(" user quit");
+        break;
+    };
+
+    if(guess == random) {
+        console.log("you are Right ! congrats!!");
+        break;
+    } else if (guess < random) {
+        guess = prompt("your guess was too small. please try again");
+
+    } else {
+        guess = prompt("your guess was too big. please try again");
+    };
+    
+    
+}
+
+
+
 
 
 
