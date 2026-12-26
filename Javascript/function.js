@@ -15,7 +15,7 @@ printName();
 
 function print1to5(){
     for(let i = 1; i<=5; i++){
-        console.log(i)
+        console.log(i);
     }
 }
 
@@ -31,5 +31,12 @@ function isAdult() {
 }
  
 isAdult();
+
+
+// 
+function printPoem() {
+    console.log("Twinkle Twinkle, little star");
+    
+}
 
 
