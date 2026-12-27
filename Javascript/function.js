@@ -66,6 +66,22 @@ funcName("Ayush",4);
 
 
 
+// Practice QS.  : Create a Function that gives us the average of 3 numbers.
+
+function avg_three_number(a, b, c) {
+    let average = (a + b + c) / 3;
+    console.log(average);
+}
+
+avg_three_number(10, 20, 30);
+
+function printTable(n) {
+    for(let i = n; i <=n*10; i += n){ console.log(i);
+    }                           
+}
+printTable(5);
+
+
 
 
 
