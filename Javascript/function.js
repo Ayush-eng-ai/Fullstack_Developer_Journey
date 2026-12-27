@@ -7,7 +7,7 @@ hello();
 
 function printName() {
     console.log("apana college");
-    console.loge("shradha khapra");
+    console.log("shradha khapra");
 }
  
 printName();
@@ -36,7 +36,38 @@ isAdult();
 // 
 function printPoem() {
     console.log("Twinkle Twinkle, little star");
-    
+
 }
+
+function rollDice() {
+    let rand = Math.floor(Math.random() * 6) + 1;
+    console.log(rand);
+
+}
+
+rollDice();
+
+rollDice();
+rollDice();
+rollDice();
+rollDice();
+rollDice();
+
+
+// Function with Arguments: Values we  pass  to the  function 
+
+
+function funcName(arg1, arg2) {
+    console.log(arg1, arg2)
+
+}
+
+funcName("Ayush",4);
+
+
+
+
+
+
 
 
