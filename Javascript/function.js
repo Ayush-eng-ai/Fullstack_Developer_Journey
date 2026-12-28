@@ -79,11 +79,55 @@ function printTable(n) {
     for(let i = n; i <=n*10; i += n){ console.log(i);
     }                           
 }
-printTable(5);
+printTable(4);
+
+function sum(a, b) {
+    return a+b;
+}
+
+
+console.log(sum(3, 4));
+
+console.log(sum(sum(3, 5), 6));
+
+// Practice Qs: Create a Function that returns the sum of numbers from 1 to n.
+
+function sum_of_n_number(n) {
+    let sum = 0;
+
+
+    for(let i = 1; i<=n; i++){
+        sum  = sum + i; 
+    }
+
+    return sum;
+
+}
+
+console.log(sum_of_n_number(56));
+
+
+// Practice Qs. : Create a Function that returns the concatenation of all strings in an array.
+
+let str = ["hi", "hello", "bye", "Ayush", "raj", "!"];
+
+function concat(str) {
+    let result = "";
+
+    for(let i = 0; i <str.length; i++) {
+        result +=str[i];
+
+    }
+     return result;
+
+}
+
+console.log(concat(str));
 
 
 
 
+// Function Scope
 
 
 
