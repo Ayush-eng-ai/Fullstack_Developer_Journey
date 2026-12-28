@@ -192,11 +192,45 @@ function changeGreet() {
 console.log(sumv(3, 4));
 
 
+// Higher Order Functions: A Function that does one or both:
+            // takes one or multiple functions as arguments
+            // returns a function
 
 
 
 
+// Higher Order Functions: Takes one or multiple functions as a arguments
 
+function multipleGreet(func, n) {  // Higher Order Functions
+    for(let i =1; i<=n; i++) {
+        func();
+    }
+}
+
+let gree_f = function() {
+    console.log("hello");
+
+}
+
+console.log(multipleGreet(gree_f, 2));
+
+
+// Return a function
+
+function oddEvenTest(request) {
+    if( request == "odd") {
+        return function(n) {
+            console.log(!(n%2 == 0));
+        }
+    } else if(request == "even"){
+        return function(n)  {
+            console.log(n%2 == 0);
+        }
+    } else {
+        console.log("wrong request"):
+        
+    }
+}
 
 
 
