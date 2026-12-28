@@ -127,7 +127,86 @@ console.log(concat(str));
 
 
 
-// Function Scope
+// Function Scope: Variables defiend inside a function are not accessible(visible) frome outside the function.
+
+let sum_f= 56;//Global Scope
+
+function calsum(a, b) {
+    let sum = a+b; // Function Scope
+    console.log(sum);
+
+}
+
+calsum(1, 2);
+
+console.log(sum);
+
+
+
+//Block Scope : Variables declared inside a {} block cannot be accessed from outside the block.
+{
+    let s = 23;
+    let p = 34;
+    function innerFunc() {
+        console.log(s);
+        console.log(p);
+    }
+    innerFunc();
+
+} 
+
+
+// Practice Qs: What will be the  output?
+
+let greet = "hello"; // Global Scope
+
+function changeGreet() {
+    let great = "namsate"; // function scope 
+    console.log(greet);
+    function innerGreet() {
+        console.log(greet); // lexical scope
+
+    }
+    innerGreet();
+
+}
+
+
+ console.log(greet);
+ console.log(changeGreet());
+
+
+
+ //Function Expressions
+
+//  const variable = function(arg1, arg2) {
+//     //do or retrun something
+//  }
+
+ const sumv= function(a, b) {
+    return a + b;
+ }
+
+
+
+console.log(sumv(3, 4));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
