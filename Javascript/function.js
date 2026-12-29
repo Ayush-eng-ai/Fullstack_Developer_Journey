@@ -258,6 +258,78 @@ const calculator = {
 console.log(calculator.add(1,3));
 
 
+// this Keyword: " This " keyword refers to an object that is executing the current piece of code.
+
+
+
+const student  = {
+    name: "Ayush",
+    age: 19,
+    eng: 95,
+    math: 94,
+    phy: 98,
+    getAvg() {
+        let avg = (this.eng + this.math +  this.phy) /3;
+        consoel.log(avg);
+        console.log(`${this.name} got avg marks = ${avg}`);
+
+    }
+}
+
+
+// window object 
+function getAvg () {
+    console.log(this);
+
+}
+
+// try & catch 
+// The try statement allows you to define a block of code to  be tested for errors while it is being executed.
+
+// The catch statement allows you to define a block of code to be executed, if an error occurs in the try block.
+
+try {
+    console.log(a);
+} catch {
+    console.log("variable a doesn't")
+}
+
+
+
+//Miscellaneous Topics
+
+// Arrow Functions
+
+        // const func = (arg1, arg2) => { function definition};
+
+const sum = (a, b) => {
+    console.log(a+b);
+}
+
+console.log(a, b);
+
+
+const cube = (n)=> {
+    return n*n*n;
+}
+
+console.log(cube(7));
+
+
+
+// Arrow Functions : Implicit return
+
+// const func = (arg1, arg2) => {value}
+
+const mul = (a, b) => (
+    a* b
+);
+
+
+
+
+
+
 
 
 
