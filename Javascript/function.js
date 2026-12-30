@@ -227,7 +227,7 @@ function oddEvenTest(request) {
             console.log(n%2 == 0);
         }
     } else {
-        console.log("wrong request"):
+        console.log("wrong request");
 
     }
 }
@@ -241,7 +241,7 @@ function oddEvenTest(request) {
 
 const calculator = {
 
-    num = 55,
+    num: 55,
 
     add: function(a, b) {
         return a + b;
@@ -302,11 +302,11 @@ try {
 
         // const func = (arg1, arg2) => { function definition};
 
-const sum = (a, b) => {
+const sumk= (a, b) => {
     console.log(a+b);
 }
 
-console.log(a, b);
+console.log(7, 8);
 
 
 const cube = (n)=> {
@@ -324,6 +324,100 @@ console.log(cube(7));
 const mul = (a, b) => (
     a* b
 );
+
+
+// Set timeout
+
+//setTimeout(function, timeout);
+
+console.log("hi there!");
+
+setTimeout( ()=> {
+    console.log("Apna college");
+
+}, 4000);
+
+console.log("welcome to");
+
+
+
+// setinterval
+
+// setInterval(() => {
+//     console.log("Hi Ayush");
+    
+// }, 3000);
+
+
+
+
+// let id1 = setInterval(() => {
+//     console.log("Hi Ayush");
+// }, 4000);
+
+
+
+// this with Arrow Functions
+
+
+const student_1 = {
+    name: "Ayush",
+    marks: 95,
+    prop: this, // global scope
+    getName: function () {
+        console.log(this);
+        return this.name;
+
+    },
+    getMarks: () => {
+        console.log(this); // parent's scope -> window
+        return this.marks;
+    
+    },
+
+    getInfo1: function () {
+        setTimeout(() => {
+            console.log(this); // student
+        }, 2000);
+    }, 
+    getInfo2: function () {
+        setTimeout(function() {
+            console.log(this); // window
+        }, 2000);
+
+    }
+}
+
+
+// Practice Qs : write an arrow function that returns the square of a number 'n'.
+ const square = (n) => n * n;
+ console.log(square(4));
+
+
+ // Practice Qs: Write  a function that prints "Hello World" 5 times at intervals of  2s each.
+
+let id1 = setInterval(()=>{
+    console.log("Hello world");
+}, 2000);
+
+setTimeout (()=> {
+    clearInterval(id1);
+    console.log("clear interval rang");k
+ },10000);
+
+
+
+
+
+let arr = [1, 2, 3, 4, 5];
+
+let print = function (el) {
+    console.log(el);
+};
+
+arr.forEach(print);
+
+
 
 
 
