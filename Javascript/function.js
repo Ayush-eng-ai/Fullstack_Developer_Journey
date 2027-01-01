@@ -418,6 +418,29 @@ let print = function (el) {
 arr.forEach(print);
 
 
+let nums = [1, 2, 3, 4, 5];
+
+let double = num.map((el) => {
+    return el * 2;
+});
+
+let double1 = nums.map((el) => el * 2);
+
+let students = [
+    {name: "Ayush", marks: 95},
+    {name: "Raj", marks: 85},
+    {name: "Shubham", marks: 75},
+    {name: "Rohit", marks: 65},
+];
+
+let gpa = students.map((student) => {
+    return student.marks / 10;
+});
+
+let gpa1 = students.map((student) => student.marks / 10);
+
+
+
  
 
 
