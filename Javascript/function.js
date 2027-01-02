@@ -402,7 +402,7 @@ let id1 = setInterval(()=>{
 
 setTimeout (()=> {
     clearInterval(id1);
-    console.log("clear interval rang");k
+    console.log("clear interval rang");
  },10000);
 
 
@@ -420,7 +420,7 @@ arr.forEach(print);
 
 let nums = [1, 2, 3, 4, 5];
 
-let double = num.map((el) => {
+let double = nums.map((el) => {
     return el * 2;
 });
 
@@ -441,11 +441,61 @@ let gpa1 = students.map((student) => student.marks / 10);
 
 
 
- 
+// Filter 
+// let newArr = arr.filter(some function definition or name);
+
+let nums1 = [2, 4, 1, 3, 4, 4, 5, 5, 5, 7, 14, 23, 13,];
+let ans = nums1.filter((el)=>{
+    return el % 2 == 0;
+})
 
 
 
 
+// Every : Returns true if evry elemnets of array gives true for some function. Else returns false.
+            //arr.every(some function definition or name);
+
+let ans1 = [1, 2, 3, 4, 5].every((el) => el > 0); // true
+// returns true if every elements of array gives true for some function. Else returns false.
+let ans2 = [1, 2, 3, 4, 5].every((el) => el > 3); // false
+
+console.log(ans1);
+console.log(ans2);
+
+
+// Some : Returns true if atleast one elemnets of array gives true for some function. Else returns false.
+            //arr.some(some function definition or name);
+
+let ans3 = [1, 2, 3, 4, 5].some((el) => el > 3); // true
+let ans4 = [1, 2, 3, 4, 5].some((el) => el > 5); // false
+
+console.log(ans3);
+// console.log(ans4);
+
+
+// Reduce : Reduces the array to a single value based on some function.
+            // arr.reduce(some function definition or name, initial value);  or
+
+            //arr.reduce( reducer function with variables for (accumulator, current element, current index, array), initial value);
+
+let ans5 = [1, 2, 3, 4, 5].reduce((acc, el) => {
+    return acc + el;
+}, 0); // 15
+
+let ans6 = [1, 2, 3, 4, 5].reduce((acc, el) => {
+    return acc * el;
+}, 1);  //120    
+
+
+// Reduce : Finding Maximum in array
+
+let ans7 = [1, 2, 3, 4, 5].reduce((acc, el) => {
+    if(el > acc) {
+        return el;  
+    } else {
+        return acc;
+    }
+}, 0); // 5
 
 
 
