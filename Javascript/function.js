@@ -497,16 +497,44 @@ let ans7 = [1, 2, 3, 4, 5].reduce((acc, el) => {
     }
 }, 0); // 5
 
+//Practice Qs: Check if all numbers in our array are multiples of 10 or not.
+
+let nums2 = [10, 20, 30, 40, 50];
+let allMultiplesOf10 = nums2.every((el) => el % 10 === 0);
+console.log(allMultiplesOf10); // true
+
+//practice Qs: Create a function to find the  min number in an array using reduce.
+
+function findMin(arr) {
+    return arr.reduce((min, el) => {
+        return el < min ? el : min;
+    }, Infinity);
+}
+
+let nums3 = [5, 2, 9, 1, 7]; 
+
+let minNumber = findMin(nums3);
+console.log(minNumber); // 1
+
+//Default Parameters: Default parameters allow named parameters to be initialized with default values if no value or undefined is passed.
+
+function greet(name = "Guest") {
+    console.log(`Hello, ${name}!`);
+}
+
+greet(); // Hello, Guest!
+greet("Ayush"); // Hello, Ayush!
 
 
+// Spread Operator: The spread operator allows an iterable such as an array or string to be expanded in places where zero or more arguments (for function calls) or elements (for array literals) are expected.
 
+let arr1 = [1, 2, 3];
+let arr2 = [4, 5, 6];
 
+let arr3 = [...arr1, ...arr2];
+console.log(arr3); // [1, 2, 3, 4, 5, 6]
 
-
-
-
-
-
+ 
 
 
 
